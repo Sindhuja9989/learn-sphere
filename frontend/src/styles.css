@@ -1,0 +1,13 @@
+*{box-sizing:border-box} body{font-family:system-ui,Arial,Helvetica,sans-serif;margin:0;background:#0b1020;color:#e8ecff}
+a{color:#9ab7ff;text-decoration:none} a:hover{text-decoration:underline}
+.nav{display:flex;gap:1rem;padding:1rem;background:#0f1630;align-items:center;border-bottom:1px solid #1e2a54}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.card{background:#0f1630;border:1px solid #1e2a54;border-radius:14px;padding:1rem;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.input, .btn, select{padding:.7rem .9rem;border-radius:10px;border:1px solid #30407a;background:#0b1020;color:#e8ecff}
+.btn{cursor:pointer} .btn.primary{background:#3756ff;border-color:#3756ff;color:white}
+.grid{display:grid;gap:1rem} .grid-2{grid-template-columns:1fr 1fr}
+.list{display:flex;flex-direction:column;gap:.6rem}
+.badge{display:inline-block;padding:.2rem .5rem;border-radius:999px;background:#1e2a54;color:#9ab7ff}
+.chat{height:380px;overflow:auto;background:#0b1020;border:1px solid #1e2a54;border-radius:12px;padding:1rem}
+.message{padding:.4rem .6rem;margin:.3rem 0;border-radius:10px;background:#121a3b}
+.small{font-size:.9rem;color:#aab7ff}
